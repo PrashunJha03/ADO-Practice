@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<center>
+    <h3>Enter Data Then Press Save Button To Save It.</h3>
+    <br /> <br />
+    @using(Html.BeginForm("Index","Home",FormMethod.Post))
+    {
+        @Html.Label("Enter Student Id")
+        @Html.TextBox("id")
+        <br /><br />
+        @Html.Label("Enter Student Name")
+        @Html.TextBox("sn")
+        <br /><br />
+        @Html.Label("Enter Student Age")
+        @Html.TextBox("sa")
+        <br /><br />
+        @Html.Label("Enter Student Fees")
+        @Html.TextBox("sf")
+        <br /><br />
+
+        <input type="submit" name="submit" value="Save" />
+        <br />
+
+    }
+    <h3>@ViewBag.msg</h3>
+</center>
